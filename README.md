@@ -137,20 +137,13 @@ Essa separação permite que os sistemas de inteligência computacional evoluam 
 
 **Projeto em fase de implementação.** Dijkstra e A* estão disponíveis no subsistema de navegação; os demais módulos e algoritmos continuam planejados.
 
-Consulte [docs/navigation.md](./docs/navigation.md) para a API Lua e exemplos de uso dos algoritmos implementados.
+Consulte [usage.md](./usage.md) para o catálogo completo da API Lua, com instruções e exemplos de uso. Veja também [docs/navigation.md](./docs/navigation.md) para detalhes dos algoritmos de navegação.
 
 ## Licença
 
 Este projeto será distribuído sob a licença GNU General Public License v3.0 (GPL-3.0).
 
 Consulte o arquivo `LICENSE` para obter os termos completos de utilização, modificação e distribuição.
-
-## Autor
-
-**LUISDASARTIMANHAS**
-
-- GitHub: https://github.com/LUISDASARTIMANHAS
-- Site: https://luisdasartimanhas.github.io/PINGOBRAS/
 
 ---
 

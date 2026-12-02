@@ -1,224 +1,165 @@
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        15/11/2025     18:37                .vscode                                                              
-d-----        24/10/2026     15:37                api                                                                  
-d-----        25/12/2025     17:52                audios                                                               
-d-----        24/10/2026     15:55                data-stage                                                           
-d-----        07/11/2026     13:09                docs                                                                 
-d-----        24/10/2026     20:47                graphics                                                             
-d-----        16/03/2026     22:38                gui                                                                  
-d-----        31/12/2025     23:13                locale                                                               
-d-----        24/10/2026     16:30                runtime                                                              
-d-----        24/10/2026     17:26                shared                                                               
+d-----        02/12/2026     11:08                algorithms                                                           
+d-----        02/12/2026     11:01                api                                                                  
+d-----        02/12/2026     11:01                data-stage                                                           
+d-----        02/12/2026     11:08                docs                                                                 
+d-----        02/12/2026     10:41                locale                                                               
+d-----        02/12/2026     11:09                tests                                                                
 -a----        15/11/2025     11:26             25 .env                                                                 
 -a----        24/10/2026     17:12             77 .gitignore                                                           
--a----        15/11/2026     19:52           5516 AGENTS.md                                                            
+-a----        02/12/2026     11:00              0 AGENTS.md                                                            
 -a----        31/12/2025     11:31           2381 autoupdate.cmd                                                       
--a----        24/10/2026     20:51              0 bugs.txt                                                             
--a----        15/11/2026     17:20          16072 changelog.txt                                                        
--a----        24/10/2026     15:35             23 control.lua                                                          
--a----        24/10/2026     20:55            147 data.lua                                                             
+-a----        02/12/2026     10:42            168 changelog.txt                                                        
+-a----        02/12/2026     11:01             63 control.lua                                                          
+-a----        02/12/2026     11:01             73 data.lua                                                             
 -a----        24/10/2026     17:12            110 exclusions.txt                                                       
 -a----        15/11/2025     11:56            128 generate-structure.cmd                                               
--a----        15/11/2026     17:18            571 info.json                                                            
--a----        24/10/2026     15:37            315 init.lua                                                             
--a----        24/10/2026     16:47        3166896 LDA-LIB_0.0.15.zip                                                   
--a----        07/11/2026     12:15        3403312 LDA-LIB_0.0.16.zip                                                   
--a----        15/11/2026     17:18        3418849 LDA-LIB_0.0.17.zip                                                   
--a----        15/11/2026     18:20        3429485 LDA-LIB_0.0.18.zip                                                   
+-a----        02/12/2026     10:45            663 info.json                                                            
+-a----        02/12/2026     11:08            159 init.lua                                                             
+-a----        02/12/2026     10:55         729699 LDA AI LOGO 1.png                                                    
+-a----        02/12/2026     10:55        1315684 LDA AI LOGO 2.png                                                    
+-a----        02/12/2026     10:55         726164 LDA AI LOGO 3.png                                                    
 -a----        15/11/2025     11:06          35823 LICENSE                                                              
--a----        24/10/2026     16:58           2239 migration.md                                                         
--a----        15/11/2026     19:52          15383 README.md                                                            
+-a----        02/12/2026     11:09           5729 README.md                                                            
 -a----        15/11/2025     11:06            120 renovate.json                                                        
--a----        24/10/2026     16:32             32 runtime.lua                                                          
--a----        15/11/2025     11:42            437 settings.lua                                                         
--a----        15/11/2026     19:53              0 structure.txt                                                        
--a----        15/11/2025     11:50        1789684 thumbnail.png                                                        
--a----        07/11/2026     13:09           3187 USAGE.md                                                             
+-a----        02/12/2026     11:12              0 structure.txt                                                        
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\.vscode
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\algorithms
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2025     18:37            835 launch.json                                                          
--a----        07/11/2026     12:06            940 settings.json                                                        
+d-----        02/12/2026     11:08                navigation                                                           
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\api
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:49           4231 modules.lua                                                          
--a----        15/11/2026     19:49           6016 registry.lua                                                         
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\audios
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\algorithms\navigation
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        25/12/2025     17:23         704785 water-bubbles.ogg                                                    
--a----        25/12/2025     17:24         241400 water.ogg                                                            
+-a----        02/12/2026     11:08           7574 astar.lua                                                            
+-a----        02/12/2026     11:08           4368 dijkstra.lua                                                         
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
-d-----        15/11/2026     18:08                addons                                                               
-d-----        15/11/2026     19:51                builders                                                             
--a----        15/11/2026     18:00            190 init.lua                                                             
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\addons
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\data-stage
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:49           3096 desert-planet.lua                                                    
--a----        15/11/2026     19:50           4962 gold.lua                                                             
--a----        15/11/2026     19:50           1719 items.lua                                                            
--a----        15/11/2026     19:50           6784 ores.lua                                                             
--a----        15/11/2026     19:50           9163 throw-in-water.lua                                                   
+d-----        02/12/2026     10:37                builders                                                             
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        15/11/2026     19:51                composites                                                           
-d-----        15/11/2026     19:46                entities                                                             
-d-----        15/11/2026     19:45                fluids                                                               
-d-----        15/11/2026     19:45                items                                                                
-d-----        15/11/2026     19:47                recipes                                                              
-d-----        15/11/2026     19:46                technologies                                                         
-d-----        15/11/2026     19:49                world                                                                
+d-----        02/12/2026     11:03                examples                                                             
+d-----        02/12/2026     10:36                factorio-docs                                                        
+-a----        02/12/2026     11:08           1840 navigation.md                                                        
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\composites
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:47           1545 base.lua                                                             
--a----        15/11/2026     19:47           1768 block-item-with-recipe.lua                                           
--a----        15/11/2026     19:47           2804 category-machines.lua                                                
--a----        15/11/2026     19:47           1479 equipment-item-with-recipe.lua                                       
--a----        15/11/2026     19:47           1336 fluid-with-recipe.lua                                                
--a----        15/11/2026     19:47            829 generic-recipe.lua                                                   
--a----        15/11/2026     19:47           1636 item-with-recipe.lua                                                 
--a----        15/11/2026     19:48           1585 throw-in-water.lua                                                   
+d-----        02/12/2026     11:03                a-star                                                               
+d-----        02/12/2026     11:03                dijkstra                                                             
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\entities
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\a-star
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:45           6926 accumulator.lua                                                      
--a----        15/11/2026     19:45           2965 base.lua                                                             
--a----        15/11/2026     19:46           3040 entity.lua                                                           
+d-----        02/12/2026     11:03                include                                                              
+d-----        02/12/2026     11:03                libs                                                                 
+-a----        30/11/2026     11:23           4699 main.c                                                               
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\fluids
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:45           1798 base.lua                                                             
--a----        15/11/2026     19:45            757 fluid.lua                                                            
--a----        15/11/2026     19:45            812 gas.lua                                                              
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\items
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\a-star\include
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:44           2296 base.lua                                                             
--a----        15/11/2026     19:44           1431 block-item.lua                                                       
--a----        15/11/2026     19:44            855 equipment-item.lua                                                   
--a----        15/11/2026     19:45           2362 item-group.lua                                                       
--a----        15/11/2026     19:45           1251 item-search.lua                                                      
--a----        15/11/2026     19:44            907 item.lua                                                             
--a----        15/11/2026     19:44           3070 ore-item.lua                                                         
+-a----        30/11/2026     11:14           4656 astar.h                                                              
+-a----        30/11/2026     11:23           2047 exportador.h                                                         
+-a----        30/11/2026     11:14            820 relatorio.h                                                          
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\recipes
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\a-star\libs
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:46           2598 base.lua                                                             
--a----        15/11/2026     19:47           1603 format-results.lua                                                   
--a----        15/11/2026     19:46           1553 recipe.lua                                                           
+-a----        30/11/2026     11:14           9896 astar.c                                                              
+-a----        30/11/2026     11:23           6539 exportador.c                                                         
+-a----        30/11/2026     11:14           6492 relatorio.c                                                          
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\technologies
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:46           1814 base.lua                                                             
--a----        15/11/2026     19:46           1582 technology.lua                                                       
--a----        15/11/2026     19:46           1112 trigger-craft.lua                                                    
--a----        15/11/2026     19:46           1055 trigger-mine.lua                                                     
--a----        15/11/2026     19:46           2346 trigger.lua                                                          
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\data-stage\builders\world
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\dijkstra
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
--a----        15/11/2026     19:48            769 autoplace-control.lua                                                
--a----        15/11/2026     19:49           4604 ore.lua                                                              
--a----        15/11/2026     19:48           5590 planet.lua                                                           
--a----        15/11/2026     19:48           2913 resource.lua                                                         
--a----        15/11/2026     19:48           3339 space-connection.lua                                                 
+d-----        02/12/2026     11:03                include                                                              
+d-----        02/12/2026     11:03                libs                                                                 
+d-----        02/12/2026     11:04                output                                                               
+-a----        30/11/2026     09:56         387554 Algoritmo de Dijkstra - Slides revisados.pdf                         
+-a----        30/11/2026     09:53           2733 main.c                                                               
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
-d-----        24/10/2026     17:12                factorio-docs                                                        
--a----        15/11/2026     19:53          19186 builders.md                                                          
--a----        07/11/2026     13:18          11930 runtime.md                                                           
--a----        07/11/2026     13:08           4136 space.md                                                             
--a----        15/11/2026     17:14           9706 utils.md                                                             
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\dijkstra\include
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        24/10/2026     17:11                doc-html                                                             
+-a----        30/11/2026     09:53           2396 dijkstra.h                                                           
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\dijkstra\libs
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        24/10/2026     17:07                auxiliary                                                            
-d-----        24/10/2026     17:08                classes                                                              
-d-----        24/10/2026     17:08                concepts                                                             
-d-----        24/10/2026     17:08                prototypes                                                           
-d-----        24/10/2026     17:08                static                                                               
-d-----        24/10/2026     17:11                types                                                                
+-a----        30/11/2026     09:53           4638 dijkstra.c                                                           
+
+
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\examples\dijkstra\output
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        30/11/2026     09:53          21507 grafo.txt                                                            
+
+
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        02/12/2026     10:40                doc-html                                                             
+
+
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        02/12/2026     10:36                auxiliary                                                            
+d-----        02/12/2026     10:36                classes                                                              
+d-----        02/12/2026     10:37                concepts                                                             
+d-----        02/12/2026     10:38                prototypes                                                           
+d-----        02/12/2026     10:38                static                                                               
+d-----        02/12/2026     10:40                types                                                                
 -a----        24/10/2026     14:17        2964740 classes.html                                                         
 -a----        24/10/2026     14:17         365175 concepts.html                                                        
 -a----        24/10/2026     14:17         553685 defines.html                                                         
@@ -236,7 +177,7 @@ d-----        24/10/2026     17:11                types
 -a----        24/10/2026     14:17         465780 types.html                                                           
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\auxiliary
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\auxiliary
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -257,7 +198,7 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:20          17151 storage.html                                                         
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\classes
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\classes
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -421,7 +362,7 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:19         167022 LuaWireConnector.html                                                
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\concepts
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\concepts
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -924,7 +865,7 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:20         136057 ZoomSpecification.html                                               
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\prototypes
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\prototypes
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -1210,13 +1151,13 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:17         318173 WallPrototype.html                                                   
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\static
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\static
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        24/10/2026     17:08                images                                                               
-d-----        24/10/2026     17:11                pagefind                                                             
+d-----        02/12/2026     10:38                images                                                               
+d-----        02/12/2026     10:40                pagefind                                                             
 -a----        24/10/2026     14:17       45813787 archive.zip                                                          
 -a----        01/12/2024     16:06            173 collapse-symbol.png                                                  
 -a----        01/12/2024     16:03          86577 control-stage.png                                                    
@@ -1233,7 +1174,7 @@ d-----        24/10/2026     17:11                pagefind
 -a----        24/10/2026     14:22           8232 style_docs.css                                                       
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\static\images
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\static\images
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -1248,13 +1189,13 @@ Mode                 LastWriteTime         Length Name
 -a----        01/12/2024     16:03           1211 too-far-from-roboport-icon.png                                       
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\static\pagefind
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\static\pagefind
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        24/10/2026     17:11                fragment                                                             
-d-----        24/10/2026     17:11                index                                                                
+d-----        02/12/2026     10:40                fragment                                                             
+d-----        02/12/2026     10:40                index                                                                
 -a----        23/06/2026     12:06          41830 pagefind-component-ui.css                                            
 -a----        23/06/2026     12:05         175488 pagefind-component-ui.js                                             
 -a----        24/10/2026     14:19            189 pagefind-entry.json                                                  
@@ -1269,8 +1210,8 @@ d-----        24/10/2026     17:11                index
 -a----        23/06/2026     12:06          68024 wasm.unknown.pagefind                                                
 
 
-    Diret贸rio: D:\Meus Projetos do 
-    VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\static\pagefind\fragment
+    Diretio: X:\Meus Projetos do 
+    VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\static\pagefind\fragment
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -2894,8 +2835,8 @@ Mode                 LastWriteTime         Length Name
 -a----        23/06/2026     12:05           1260 unknown_ffd3d46.pf_fragment                                          
 
 
-    Diret贸rio: D:\Meus Projetos do 
-    VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\static\pagefind\index
+    Diretio: X:\Meus Projetos do 
+    VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\static\pagefind\index
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -3010,7 +2951,7 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:21          28786 unknown_ff892bb.pf_index                                             
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\docs\factorio-docs\doc-html\types
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\docs\factorio-docs\doc-html\types
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -3677,78 +3618,16 @@ Mode                 LastWriteTime         Length Name
 -a----        24/10/2026     14:22         154327 WorldAmbientSoundDefinition.html                                     
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\graphics
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\locale
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        15/11/2026     19:00                entities                                                             
-d-----        15/11/2026     19:03                icons                                                                
-d-----        24/10/2026     20:37                technology                                                           
+d-----        02/12/2026     10:41                en-us                                                                
+d-----        02/12/2026     10:41                pt-BR                                                                
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\graphics\entities
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        01/12/2024     15:11        1228316 coal-ore.png                                                         
--a----        15/11/2026     18:59        1166675 gold-ore.png                                                         
--a----        29/12/2025     12:25          33580 throw-in-water.png                                                   
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\graphics\icons
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
-d-----        15/11/2026     18:31                planets                                                              
--a----        27/05/2026     01:14          43761 biomass.png                                                          
--a----        01/12/2024     16:06           8297 coal-1.png                                                           
--a----        01/12/2024     15:52           8624 coal-2.png                                                           
--a----        01/12/2024     15:52           8196 coal-3.png                                                           
--a----        01/12/2024     15:53           9846 coal-dark-background.png                                             
--a----        01/12/2024     16:06           8149 coal.png                                                             
--a----        15/11/2026     19:03          17467 gold-1.png                                                           
--a----        15/11/2026     19:04          17374 gold-2.png                                                           
--a----        15/11/2026     19:03          17067 gold-3.png                                                           
--a----        15/11/2026     19:03          19818 gold.png                                                             
--a----        27/05/2026     01:14          35432 liquid-biofuel.png                                                   
--a----        27/05/2026     01:14          36458 solid-biofuel.png                                                    
--a----        29/12/2025     12:25          33580 throw-in-water.png                                                   
--a----        01/12/2024     16:00           5376 yumako-seed-x2-1.png                                                 
--a----        01/12/2024     16:00           5241 yumako-seed-x2-2.png                                                 
--a----        01/12/2024     16:02           4730 yumako-seed-x2-3.png                                                 
--a----        01/12/2024     16:00           4845 yumako-seed-x2-4.png                                                 
--a----        01/12/2024     16:00           8806 yumako-seed-x2.png                                                   
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\graphics\icons\planets
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        24/10/2026     20:50          87039 desert-planet.png                                                    
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\graphics\technology
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        24/10/2026     20:50          87039 planet-discovery-desert-planet.png                                   
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\locale
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
-d-----        15/11/2026     18:05                en-us                                                                
-d-----        15/11/2026     18:02                pt-BR                                                                
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\locale\en-us
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\locale\en-us
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -3758,7 +3637,7 @@ Mode                 LastWriteTime         Length Name
 -a----        31/12/2025     23:13            227 settings.cfg                                                         
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\locale\pt-BR
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\locale\pt-BR
 
 
 Mode                 LastWriteTime         Length Name                                                                 
@@ -3768,43 +3647,11 @@ Mode                 LastWriteTime         Length Name
 -a----        31/12/2025     23:14            225 settings.cfg                                                         
 
 
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\runtime
+    Diretio: X:\Meus Projetos do VSCode\Factorio-mods\FACTORIO-LDA-LIB-AI\tests
 
 
 Mode                 LastWriteTime         Length Name                                                                 
 ----                 -------------         ------ ----                                                                 
-d-----        07/11/2026     12:29                modules                                                              
--a----        07/11/2026     12:23            781 commands.lua                                                         
--a----        24/10/2026     15:35            540 function-registry.lua                                                
--a----        07/11/2026     12:29           3459 init.lua                                                             
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\runtime\modules
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        15/11/2026     17:06           5499 entity.lua                                                           
--a----        07/11/2026     12:35           9116 equipment_grid.lua                                                   
--a----        15/11/2026     17:06          14083 gui.lua                                                              
--a----        15/11/2026     17:06           7147 item.lua                                                             
--a----        07/11/2026     12:36          14038 network.lua                                                          
--a----        15/11/2026     17:06           6337 player.lua                                                           
--a----        07/11/2026     12:35           7212 world.lua                                                            
-
-
-    Diret贸rio: D:\Meus Projetos do VSCode\Factorio-mods\factorio-LDA-LIB\shared
-
-
-Mode                 LastWriteTime         Length Name                                                                 
-----                 -------------         ------ ----                                                                 
--a----        24/10/2026     15:56           2031 control-ambent-effects.lua                                           
--a----        24/10/2026     15:56          10423 control-animations.lua                                               
--a----        24/10/2026     16:57          18128 control-energy-sources.lua                                           
--a----        29/11/2025     09:25           1028 control-get-mod-path.lua                                             
--a----        15/11/2026     17:05          20744 control-utils.lua                                                    
--a----        24/10/2026     17:28           2986 planet-mapgen-util.lua                                               
--a----        15/11/2026     17:05           3761 planet-surface-properties.lua                                        
--a----        05/01/2026     16:04           1098 tech-util.lua                                                        
+-a----        02/12/2026     11:09           1684 navigation.lua                                                       
 
 

@@ -7,5 +7,7 @@
 *.bat
 *.exe
 *.html
+*.c
 exclusions.txt
 docs/factorio-docs/**
+docs/examples/**

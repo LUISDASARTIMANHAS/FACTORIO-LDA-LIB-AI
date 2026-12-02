@@ -1,9 +1,9 @@
 # Algoritmos de navegação
 
-Os algoritmos podem ser carregados pela API pública da biblioteca:
+O catálogo completo das funções públicas e dos exemplos está em [usage.md](../usage.md). Os algoritmos podem ser carregados pela API pública da biblioteca:
 
 ```lua
-local LDA_AI = require("__LDA-AI__/init")
+local LDA_AI = require("__LDA-LIB-AI__/init")
 local dijkstra = LDA_AI.navigation.dijkstra
 local astar = LDA_AI.navigation.astar
 ```
