@@ -1,0 +1,11 @@
+.env
+*.cmd
+.gitignore
+*.zip
+*.git
+./.vscode/
+*.bat
+*.exe
+*.html
+exclusions.txt
+docs/factorio-docs/**

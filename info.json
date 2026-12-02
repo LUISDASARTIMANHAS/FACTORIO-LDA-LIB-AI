@@ -1,0 +1,16 @@
+
+{
+    "name": "LDA-AI",
+    "version": "0.1.0",
+    "title": "LDA-AI - Artificial Intelligence Library",
+    "author": "LUISDASARTIMANHAS",
+    "contact": "luisaugustodesouza785@gmail.com",
+    "homepage": "https://github.com/LUISDASARTIMANHAS/LDA-AI",
+    "description": "A modular computational intelligence library for Factorio. Provides reusable algorithms and systems for pathfinding, autonomous agents, neural networks, evolutionary computation, optimization and intelligent decision-making.",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base >= 2.1.25"
+    ],
+    "license": "GNU GPLv3",
+    "thumbnail": "thumbnail.png"
+}
