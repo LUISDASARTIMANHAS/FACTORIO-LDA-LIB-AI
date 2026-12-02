@@ -18,7 +18,7 @@ O projeto será organizado em subsistemas independentes.
 
 | Módulo | Descrição | Status |
 |---|---|---|
-| Navigation | Busca de caminhos, planejamento de rotas e navegação | Planejado |
+| Navigation | Busca de caminhos, planejamento de rotas e navegação | Parcial — Dijkstra e A* |
 | Agents | Agentes autônomos e comportamento de NPCs | Planejado |
 | Neural Computing | Redes neurais e reconhecimento de padrões | Planejado |
 | Evolutionary Computing | Algoritmos genéticos e otimização evolutiva | Planejado |
@@ -26,10 +26,13 @@ O projeto será organizado em subsistemas independentes.
 
 ### Navigation — Navegação e Pathfinding
 
-Algoritmos e funcionalidades planejadas:
+Algoritmos implementados:
 
 - A* (A-Star)
 - Dijkstra
+
+Algoritmos e funcionalidades planejadas:
+
 - Busca em Largura (BFS)
 - Weighted A*
 - Navegação baseada em grafos
@@ -132,11 +135,9 @@ Essa separação permite que os sistemas de inteligência computacional evoluam 
 
 ## Estado do Desenvolvimento
 
-**Projeto em fase de planejamento e estruturação.**
+**Projeto em fase de implementação.** Dijkstra e A* estão disponíveis no subsistema de navegação; os demais módulos e algoritmos continuam planejados.
 
-Os módulos apresentados representam funcionalidades planejadas e não necessariamente implementações já disponíveis.
-
-O desenvolvimento será realizado progressivamente, começando pelo subsistema de navegação e pathfinding.
+Consulte [docs/navigation.md](./docs/navigation.md) para a API Lua e exemplos de uso dos algoritmos implementados.
 
 ## Licença
 

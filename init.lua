@@ -1,2 +1,6 @@
--- Public algorithms will be exposed here as their subsystems are implemented.
-return {}
+return {
+    navigation = {
+        dijkstra = require("algorithms.navigation.dijkstra"),
+        astar = require("algorithms.navigation.astar")
+    }
+}
