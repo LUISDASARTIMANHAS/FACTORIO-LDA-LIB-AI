@@ -1,6 +1,6 @@
 # Tarefas de implementação: demonstrações de navegação
 
-**Status:** planejamento; nenhuma das demos descritas aqui está implementada.
+**Status:** tarefas 01 e 02 implementadas; a tarefa 03 está implementada e aguarda validação manual em partida real.
 
 Este conjunto descreve como demonstrar A* e Dijkstra no Factorio sem misturar regras do jogo aos algoritmos puros. Cada tarefa pode ser passada a um desenvolvedor; a tarefa 03 depende dos contratos das tarefas 01 e 02.
 

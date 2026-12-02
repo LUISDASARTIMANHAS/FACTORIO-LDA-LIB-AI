@@ -1,6 +1,6 @@
 # Tarefa 03 — Demo jogável de navegação
 
-**Status:** planejada  
+**Status:** implementada (depende de validação manual em partida real)
 **Pré-requisitos:** contratos das tarefas [01](./01-adaptadores-runtime.md) e [02](./02-rastreamento-algoritmos.md)
 
 ## Objetivo

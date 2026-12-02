@@ -1,1 +1,1 @@
--- Data-stage prototypes will be registered here as they are implemented.
+require("data-stage.navigation_demo")

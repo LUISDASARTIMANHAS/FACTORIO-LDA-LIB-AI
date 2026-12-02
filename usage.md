@@ -166,6 +166,31 @@ if traced then
 end
 ```
 
+## Demonstração jogável no runtime
+
+A demonstração é acionada por comando e não altera o mapa além de criar um marcador temporário próprio do mod.
+
+```text
+/lda-ai-demo grade astar
+/lda-ai-demo grade dijkstra
+/lda-ai-demo mundo astar
+/lda-ai-demo mundo dijkstra
+/lda-ai-demo cancel
+```
+
+No cenário `grade`, a demonstração usa uma grade fixa com início e destino conhecidos. No cenário `mundo`, selecione uma entidade antes de executar o comando; o início é a posição do jogador e o destino é a posição da entidade selecionada.
+
+Validação manual:
+
+1. Inicie uma partida com o mod ativo.
+2. Execute um dos quatro pares cenário/algoritmo.
+3. Confirme que os marcadores mostram a ordem de visita e a linha mostra a rota final.
+4. Confirme que o marcador percorre a rota a uma velocidade fixa e é removido ao concluir.
+5. Teste destino bloqueado ou inexistente; o sistema deve informar o motivo e não iniciar o movimento.
+6. Execute `/lda-ai-demo cancel` durante uma demonstração ativa.
+
+Não há validação in-game declarada até que esses comandos sejam executados em uma partida real.
+
 ## Atualização deste guia
 
 Ao adicionar, modificar ou remover uma função pública, atualize esta página na mesma alteração. Funções auxiliares locais não fazem parte da API pública e não precisam ser listadas.

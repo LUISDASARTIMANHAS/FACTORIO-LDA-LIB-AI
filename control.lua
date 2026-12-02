@@ -1,4 +1,5 @@
 local statistics_gui = require("runtime.statistics_gui")
+local navigation_demo = require("runtime.navigation_demo")
 local logger = require("algorithms.logger")
 
 local function add_button_to_all_players()
@@ -17,3 +18,4 @@ script.on_init(add_button_to_all_players)
 script.on_configuration_changed(add_button_to_all_players)
 script.on_event(defines.events.on_player_created, on_player_created)
 script.on_event(defines.events.on_gui_click, statistics_gui.on_gui_click)
+navigation_demo.register()

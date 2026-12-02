@@ -44,9 +44,9 @@ Algoritmos e funcionalidades planejadas:
 - Integração com o sistema nativo de navegação do Factorio
 - Planejamento dinâmico de rotas
 
-#### Demonstrações jogáveis de navegação — Planejadas
+#### Demonstrações jogáveis de navegação — Implementadas
 
-Está planejada uma demonstração que compara A* e Dijkstra em uma grade fixa e no terreno atual, com uma entidade marcadora, visualização da rota e resumo dos cálculos. Essa integração ainda não está implementada. O escopo foi dividido em tarefas para desenvolvimento em [docs/implementacao/README.md](./docs/implementacao/README.md).
+O comando `/lda-ai-demo <grade|mundo> <astar|dijkstra>` executa uma demonstração visual em uma grade fixa ou no terreno próximo ao jogador. Use `/lda-ai-demo cancel` para cancelar a demonstração ativa do jogador. O cenário `mundo` requer uma entidade selecionada e uma área caminhável válida. A entidade marcadora percorre a rota calculada enquanto a expansão da busca é exibida apenas ao jogador que iniciou a demo.
 
 ### Statistics — Estatísticas do Runtime
 
