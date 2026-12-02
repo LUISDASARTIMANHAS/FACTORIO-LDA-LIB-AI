@@ -31,6 +31,7 @@ Algoritmos implementados:
 
 - A* (A-Star)
 - Dijkstra
+- Adaptadores internos de amostragem do terreno e conversao para grid/grafo
 
 Algoritmos e funcionalidades planejadas:
 
@@ -41,6 +42,10 @@ Algoritmos e funcionalidades planejadas:
 - Motores personalizados de pathfinding
 - Integração com o sistema nativo de navegação do Factorio
 - Planejamento dinâmico de rotas
+
+#### Demonstrações jogáveis de navegação — Planejadas
+
+Está planejada uma demonstração que compara A* e Dijkstra em uma grade fixa e no terreno atual, com uma entidade marcadora, visualização da rota e resumo dos cálculos. Essa integração ainda não está implementada. O escopo foi dividido em tarefas para desenvolvimento em [docs/implementacao/README.md](./docs/implementacao/README.md).
 
 ### Statistics — Estatísticas do Runtime
 
