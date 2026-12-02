@@ -20,6 +20,14 @@
 - Preserve determinismo para compatibilidade com multiplayer e não presuma APIs ou comportamentos do Factorio sem verificá-los.
 - Valide entradas e informe erros de forma explícita. Não altere os dados recebidos sem que o contrato da função determine isso.
 
+## Logs e erros
+
+- Todas as funções Lua, públicas ou auxiliares, devem registrar informações de depuração nos logs do Factorio usando `log()`. Inclua contexto conciso que identifique o módulo/função e o resultado ou estado relevante; não despeje grids, matrizes ou estruturas grandes nos logs.
+- Em algoritmos puros, preserve a independência do Factorio centralizando a chamada a `log()` em um adaptador/logger apropriado. Quando executada no Factorio, a função ainda deve produzir seu registro de depuração.
+- Não registre uma mensagem por iteração de loops internos de busca. Registre o início/resultado da operação ou eventos pontuais que ajudem a diagnosticar o fluxo sem inundar `factorio-current.log`.
+- Use `error()` para entradas inválidas ou estados inesperados que impeçam a função de produzir um resultado válido. Inclua contexto útil; o erro não deve ser capturado e ignorado.
+- Não use `error()` para resultados normais do algoritmo, como ausência de caminho. Nesses casos, retorne o resultado/status documentado e registre a informação com `log()`.
+
 ## Documentação e changelog
 
 - Escreva e mantenha a documentação do projeto em português.

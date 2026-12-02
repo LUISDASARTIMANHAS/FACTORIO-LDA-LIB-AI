@@ -12,6 +12,8 @@ local LDA_AI = require("__LDA-LIB-AI__/init")
 
 Os algoritmos de navegação ficam disponíveis em `LDA_AI.navigation`.
 
+As funções registram início e conclusão nos logs do Factorio usando `log()`, sem despejar matrizes ou grids completos. Entradas inválidas são registradas e interrompem a chamada com `error()`; resultados normais como `no_path` são registrados e retornados como status.
+
 ## Navegação
 
 ### `LDA_AI.navigation.dijkstra.find_shortest_path(weights, source, destination)`
@@ -32,7 +34,7 @@ Calcula o caminho de menor custo entre dois vértices usando Dijkstra.
   - `distances` (`table`): custos mínimos encontrados a partir da origem. Vértices inalcançáveis não aparecem na tabela.
   - `previous` (`table`): predecessor de cada vértice alcançado, quando houver.
 - Se não houver rota, retorna `nil, "no_path"`.
-- Matriz inválida, índices fora do intervalo ou pesos negativos/não finitos causam erro Lua. Peso zero significa ausência de aresta, não uma aresta de custo zero.
+- Matriz inválida, índices fora do intervalo ou pesos negativos/não finitos são registrados com `log()` e causam erro Lua via `error()`. Peso zero significa ausência de aresta, não uma aresta de custo zero.
 
 **Exemplo**
 
@@ -76,7 +78,7 @@ Encontra uma rota de custo mínimo em um grid usando A* e a distância de Manhat
   - `expanded` (`integer`): quantidade de células expandidas.
 - Se o início ou destino estiver fora do grid ou em um obstáculo, retorna `nil, "invalid_endpoint"`.
 - Se não houver rota, retorna `nil, "no_path"`.
-- Grid inválido, coordenadas malformadas ou células diferentes de `0` e `1` causam erro Lua.
+- Grid inválido, coordenadas malformadas ou células diferentes de `0` e `1` são registrados com `log()` e causam erro Lua via `error()`.
 
 **Exemplo**
 

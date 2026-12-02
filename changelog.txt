@@ -1,5 +1,7 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.0.1
-Date: 15/11/2025
+Date: 02/12/2026
   Changes:
+    - Adicionada a regra de registrar diagnósticos com log() e tratar falhas com error() nas funções Lua.
+    - Atualizados Dijkstra e A* para registrar execuções e falhas nos logs do Factorio.
     - initial commit.

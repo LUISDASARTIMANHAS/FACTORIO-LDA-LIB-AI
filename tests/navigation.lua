@@ -1,5 +1,10 @@
 package.path = "./?.lua;./?/init.lua;" .. package.path
 
+local emitted_logs = {}
+log = function(message)
+    emitted_logs[#emitted_logs + 1] = message
+end
+
 local navigation = require("init").navigation
 
 local weights = {
@@ -27,6 +32,7 @@ assert(not pcall(
     1,
     2
 ))
+assert(emitted_logs[#emitted_logs]:find("error:", 1, true) ~= nil)
 
 local grid = {
     {0, 0, 0, 0},
@@ -64,3 +70,27 @@ assert(not pcall(
     {row = 1, column = 1},
     {row = 2, column = 1}
 ))
+assert(emitted_logs[#emitted_logs]:find("error:", 1, true) ~= nil)
+
+local expected_scopes = {
+    "dijkstra.validate_matrix",
+    "dijkstra.validate_vertex",
+    "dijkstra.reconstruct_path",
+    "dijkstra.find_shortest_path",
+    "astar.validate_grid",
+    "astar.validate_position",
+    "astar.create_grid",
+    "astar.reconstruct_path",
+    "astar.find_path"
+}
+
+for _, scope in ipairs(expected_scopes) do
+    local found = false
+    for _, message in ipairs(emitted_logs) do
+        if message:find(scope, 1, true) then
+            found = true
+            break
+        end
+    end
+    assert(found, "missing diagnostic log for " .. scope)
+end
