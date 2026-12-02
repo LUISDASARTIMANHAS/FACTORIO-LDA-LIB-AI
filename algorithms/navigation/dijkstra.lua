@@ -117,12 +117,34 @@ local function reconstruct_path(previous, source, destination, size)
     return nil
 end
 
-function M.find_shortest_path(weights, source, destination)
+local function validate_capture_options(options)
+    logger.write("dijkstra.validate_capture_options", "validating capture options")
+    if options == nil then
+        logger.write("dijkstra.validate_capture_options", "capture disabled")
+        return false
+    end
+    if type(options) ~= "table" then
+        logger.fail("dijkstra.validate_capture_options", "options must be a table", 3)
+    end
+    if options.capture ~= nil and type(options.capture) ~= "boolean" then
+        logger.fail("dijkstra.validate_capture_options", "options.capture must be a boolean", 3)
+    end
+    local capture = options.capture == true
+    logger.write("dijkstra.validate_capture_options", "capture " .. (capture and "enabled" or "disabled"))
+    return capture
+end
+
+function M.find_shortest_path(weights, source, destination, options)
     logger.write("dijkstra.find_shortest_path", "started")
 
     local size = validate_matrix(weights)
     validate_vertex(source, size, "source")
     validate_vertex(destination, size, "destination")
+    local capture = validate_capture_options(options)
+    local trace
+    if capture then
+        trace = {}
+    end
 
     local distances = {}
     local previous = {}
@@ -149,6 +171,9 @@ function M.find_shortest_path(weights, source, destination)
         end
 
         visited[current] = true
+        if capture then
+            trace[#trace + 1] = current
+        end
         if current == destination then
             break
         end
@@ -190,12 +215,16 @@ function M.find_shortest_path(weights, source, destination)
         "dijkstra.find_shortest_path",
         "completed: cost=" .. distances[destination] .. ", vertices=" .. #path
     )
-    return {
+    local result = {
         path = path,
         cost = distances[destination],
         distances = public_distances,
         previous = previous
     }
+    if capture then
+        result.trace = trace
+    end
+    return result
 end
 
 return M

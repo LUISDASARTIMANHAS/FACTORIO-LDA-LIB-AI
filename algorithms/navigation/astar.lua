@@ -125,6 +125,23 @@ local function create_grid(row_count, column_count, value)
     return grid
 end
 
+local function validate_capture_options(options)
+    logger.write("astar.validate_capture_options", "validating capture options")
+    if options == nil then
+        logger.write("astar.validate_capture_options", "capture disabled")
+        return false
+    end
+    if type(options) ~= "table" then
+        logger.fail("astar.validate_capture_options", "options must be a table", 3)
+    end
+    if options.capture ~= nil and type(options.capture) ~= "boolean" then
+        logger.fail("astar.validate_capture_options", "options.capture must be a boolean", 3)
+    end
+    local capture = options.capture == true
+    logger.write("astar.validate_capture_options", "capture " .. (capture and "enabled" or "disabled"))
+    return capture
+end
+
 local function reconstruct_path(parent_rows, parent_columns, start_row, start_column, goal_row, goal_column, limit)
     logger.write("astar.reconstruct_path", "reconstructing path")
 
@@ -157,12 +174,17 @@ local function reconstruct_path(parent_rows, parent_columns, start_row, start_co
     return nil
 end
 
-function M.find_path(grid, start, goal)
+function M.find_path(grid, start, goal, options)
     logger.write("astar.find_path", "started")
 
     local row_count, column_count = validate_grid(grid)
     local start_row, start_column = validate_position(start, "start")
     local goal_row, goal_column = validate_position(goal, "goal")
+    local capture = validate_capture_options(options)
+    local trace
+    if capture then
+        trace = {}
+    end
 
     if start_row < 1 or start_row > row_count
         or start_column < 1 or start_column > column_count
@@ -199,7 +221,11 @@ function M.find_path(grid, start, goal)
                     local heuristic = math.abs(row - goal_row) + math.abs(column - goal_column)
                     if current_row == nil
                         or f_score[row][column] < current_f
-                        or (f_score[row][column] == current_f and heuristic < current_h) then
+                        or (f_score[row][column] == current_f and heuristic < current_h)
+                        or (f_score[row][column] == current_f
+                            and heuristic == current_h
+                            and (row < current_row
+                                or (row == current_row and column < current_column))) then
                         current_row = row
                         current_column = column
                         current_f = f_score[row][column]
@@ -217,6 +243,9 @@ function M.find_path(grid, start, goal)
         opened[current_row][current_column] = false
         closed[current_row][current_column] = true
         expanded = expanded + 1
+        if capture then
+            trace[#trace + 1] = {row = current_row, column = current_column}
+        end
 
         if current_row == goal_row and current_column == goal_column then
             local path = reconstruct_path(
@@ -236,11 +265,15 @@ function M.find_path(grid, start, goal)
                 "astar.find_path",
                 "completed: cost=" .. g_score[goal_row][goal_column] .. ", expanded=" .. expanded
             )
-            return {
+            local result = {
                 path = path,
                 cost = g_score[goal_row][goal_column],
                 expanded = expanded
             }
+            if capture then
+                result.trace = trace
+            end
+            return result
         end
 
         for index = 1, #NEIGHBORS do

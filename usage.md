@@ -44,7 +44,7 @@ LDA_AI.statistics.increment("agents.decisions", 3)
 
 ## Navegação
 
-### `LDA_AI.navigation.dijkstra.find_shortest_path(weights, source, destination)`
+### `LDA_AI.navigation.dijkstra.find_shortest_path(weights, source, destination, options)`
 
 Calcula o caminho de menor custo entre dois vértices usando Dijkstra.
 
@@ -53,6 +53,7 @@ Calcula o caminho de menor custo entre dois vértices usando Dijkstra.
 - `weights` (`table`): matriz quadrada de adjacência. Os índices dos vértices começam em `1`; `0` representa ausência de aresta e valores positivos representam o custo da aresta.
 - `source` (`integer`): índice do vértice de origem.
 - `destination` (`integer`): índice do vértice de destino.
+- `options` (`table`, opcional): opções da busca. `capture` (`boolean`, opcional) habilita o rastreamento e usa `false` por padrão.
 
 **Retorno**
 
@@ -61,6 +62,7 @@ Calcula o caminho de menor custo entre dois vértices usando Dijkstra.
   - `cost` (`number`): custo total do caminho.
   - `distances` (`table`): custos mínimos encontrados a partir da origem. Vértices inalcançáveis não aparecem na tabela.
   - `previous` (`table`): predecessor de cada vértice alcançado, quando houver.
+  - `trace` (`table`, somente com `capture = true`): sequência determinística dos vértices visitados, do primeiro ao destino ou ao fim da busca; não é incluído nas chamadas normais.
 - Se não houver rota, retorna `nil, "no_path"`.
 - Matriz inválida, índices fora do intervalo ou pesos negativos/não finitos são registrados com `log()` e causam erro Lua via `error()`. Peso zero significa ausência de aresta, não uma aresta de custo zero.
 
@@ -85,9 +87,22 @@ if result then
 elseif err == "no_path" then
     log("Nao existe rota entre os vertices.")
 end
+
+local traced, trace_error = LDA_AI.navigation.dijkstra.find_shortest_path(
+    weights,
+    1,
+    4,
+    {capture = true}
+)
+if traced then
+    -- traced.trace contem a sequencia ordenada dos vertices visitados.
+    for _, vertex in ipairs(traced.trace) do
+        log("Vertice visitado: " .. vertex)
+    end
+end
 ```
 
-### `LDA_AI.navigation.astar.find_path(grid, start, goal)`
+### `LDA_AI.navigation.astar.find_path(grid, start, goal, options)`
 
 Encontra uma rota de custo mínimo em um grid usando A* e a distância de Manhattan como heurística. A busca permite movimentos ortogonais (cima, baixo, esquerda e direita), cada um com custo `1`.
 
@@ -96,6 +111,7 @@ Encontra uma rota de custo mínimo em um grid usando A* e a distância de Manhat
 - `grid` (`table`): matriz retangular. Cada célula deve ser `0` (livre) ou `1` (obstáculo).
 - `start` (`table`): coordenada de início no formato `{row = numero, column = numero}`.
 - `goal` (`table`): coordenada de destino no mesmo formato.
+- `options` (`table`, opcional): opções da busca. `capture` (`boolean`, opcional) habilita o rastreamento e usa `false` por padrão.
 - As coordenadas e os índices do grid começam em `1`.
 
 **Retorno**
@@ -104,6 +120,7 @@ Encontra uma rota de custo mínimo em um grid usando A* e a distância de Manhat
   - `path` (`table`): sequência de coordenadas `{row, column}`, incluindo início e destino.
   - `cost` (`number`): quantidade mínima de movimentos.
   - `expanded` (`integer`): quantidade de células expandidas.
+  - `trace` (`table`, somente com `capture = true`): sequência determinística das células expandidas, incluindo início e destino em uma rota encontrada; não é incluído nas chamadas normais.
 - Se o início ou destino estiver fora do grid ou em um obstáculo, retorna `nil, "invalid_endpoint"`.
 - Se não houver rota, retorna `nil, "no_path"`.
 - Grid inválido, coordenadas malformadas ou células diferentes de `0` e `1` são registrados com `log()` e causam erro Lua via `error()`.
@@ -133,6 +150,19 @@ elseif err == "no_path" then
     log("Nao existe rota ate o destino.")
 elseif err == "invalid_endpoint" then
     log("O inicio ou destino e invalido ou esta bloqueado.")
+end
+
+local traced, trace_error = LDA_AI.navigation.astar.find_path(
+    grid,
+    {row = 1, column = 1},
+    {row = 3, column = 4},
+    {capture = true}
+)
+if traced then
+    -- traced.trace contem as celulas expandidas em ordem deterministica.
+    for _, position in ipairs(traced.trace) do
+        log("Celula expandida: " .. position.row .. ", " .. position.column)
+    end
 end
 ```
 

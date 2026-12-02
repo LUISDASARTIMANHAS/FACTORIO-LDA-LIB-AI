@@ -32,6 +32,7 @@ Algoritmos implementados:
 - A* (A-Star)
 - Dijkstra
 - Adaptadores internos de amostragem do terreno e conversao para grid/grafo
+- Rastreamento opcional deterministico de celulas expandidas pelo A* e vertices visitados pelo Dijkstra
 
 Algoritmos e funcionalidades planejadas:
 

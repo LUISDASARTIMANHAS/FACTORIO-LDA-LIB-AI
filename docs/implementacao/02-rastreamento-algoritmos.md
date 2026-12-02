@@ -1,6 +1,6 @@
 # Tarefa 02 — Rastreamento dos algoritmos de navegação
 
-**Status:** planejada  
+**Status:** implementada
 **Pré-requisitos:** nenhum
 
 ## Objetivo
@@ -34,3 +34,11 @@ Prefira uma opção interna ou opcional compatível com as assinaturas atuais. N
 ## Entrega
 
 Atualize os testes de navegação e a documentação da API somente se o contrato público mudar. Registre no resumo de implementação qualquer decisão de compatibilidade e o custo máximo de memória da captura na área limitada pela tarefa 01.
+
+## Implementação
+
+- A* aceita `options.capture = true` como quarto argumento opcional e inclui `trace` com as células expandidas em uma tabela de resultado bem-sucedida.
+- Dijkstra aceita `options.capture = true` como quarto argumento opcional e inclui `trace` com os vértices visitados em uma tabela de resultado bem-sucedida.
+- Sem `capture = true`, os resultados preservam os contratos atuais e não incluem `trace`.
+- Casos `no_path` e `invalid_endpoint` continuam retornando somente `nil, status`; não há rastreamento enganoso nesses casos.
+- A captura ocupa no máximo uma entrada por célula ou vértice visitado. Na área máxima da tarefa 01, A* usa no máximo 400 registros e Dijkstra usa no máximo 400 registros de vértices.
