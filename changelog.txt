@@ -2,6 +2,9 @@
 Version: 0.0.1
 Date: 02/12/2026
   Changes:
+    - Adicionados painel de estatísticas do runtime e API extensível para contadores da partida.
+    - Documentadas as métricas implementadas e atualizadas as instruções de uso.
     - Adicionada a regra de registrar diagnósticos com log() e tratar falhas com error() nas funções Lua.
     - Atualizados Dijkstra e A* para registrar execuções e falhas nos logs do Factorio.
+    - Reorganizadas as regras do projeto em instrucoes obrigatorias e verificaveis.
     - initial commit.

@@ -14,6 +14,34 @@ Os algoritmos de navegação ficam disponíveis em `LDA_AI.navigation`.
 
 As funções registram início e conclusão nos logs do Factorio usando `log()`, sem despejar matrizes ou grids completos. Entradas inválidas são registradas e interrompem a chamada com `error()`; resultados normais como `no_path` são registrados e retornados como status.
 
+## Estatísticas do runtime
+
+Durante o jogo, o painel pode ser aberto pelo botão **Estatísticas** na barra superior. Use **Atualizar** para reler os contadores registrados. As métricas de navegação são registradas automaticamente.
+
+### `LDA_AI.statistics.increment(name, amount)`
+
+Adiciona um valor a um contador agregado da partida. Sistemas adicionais podem usar esta função para expor suas próprias métricas no painel.
+
+**Parâmetros**
+
+- `name` (`string`, obrigatório): identificador de 1 a 100 caracteres, contendo apenas letras, dígitos, pontos, sublinhados ou hífens.
+- `amount` (`number`, opcional): valor finito e não negativo a adicionar. O padrão é `1`.
+
+**Retorno**
+
+- `true` quando a métrica é armazenada no runtime do Factorio.
+- `false` quando chamada fora do runtime.
+- Nome ou incremento inválido, estado armazenado inválido ou estouro numérico são registrados com `log()` e causam erro Lua via `error()`.
+
+As métricas são globais para a partida e persistem no save.
+
+```lua
+local LDA_AI = require("__LDA-LIB-AI__/init")
+
+LDA_AI.statistics.increment("agents.created")
+LDA_AI.statistics.increment("agents.decisions", 3)
+```
+
 ## Navegação
 
 ### `LDA_AI.navigation.dijkstra.find_shortest_path(weights, source, destination)`

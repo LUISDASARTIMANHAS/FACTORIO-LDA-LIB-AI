@@ -12,13 +12,14 @@ O principal objetivo da LDA-AI é tornar técnicas avançadas de inteligência c
 
 Em vez de se concentrar em uma única técnica de inteligência artificial, a LDA-AI pretende reunir algoritmos clássicos, técnicas de aprendizado de máquina, computação bioinspirada e sistemas inteligentes de tomada de decisão em uma arquitetura unificada.
 
-## Módulos Planejados
+## Módulos Implementados e Planejados
 
 O projeto será organizado em subsistemas independentes.
 
 | Módulo | Descrição | Status |
 |---|---|---|
 | Navigation | Busca de caminhos, planejamento de rotas e navegação | Parcial — Dijkstra e A* |
+| Statistics | Métricas agregadas do runtime e painel para jogadores | Implementado |
 | Agents | Agentes autônomos e comportamento de NPCs | Planejado |
 | Neural Computing | Redes neurais e reconhecimento de padrões | Planejado |
 | Evolutionary Computing | Algoritmos genéticos e otimização evolutiva | Planejado |
@@ -40,6 +41,10 @@ Algoritmos e funcionalidades planejadas:
 - Motores personalizados de pathfinding
 - Integração com o sistema nativo de navegação do Factorio
 - Planejamento dinâmico de rotas
+
+### Statistics — Estatísticas do Runtime
+
+O painel acessível pelo botão **Estatísticas** na barra superior mostra métricas acumuladas da partida. A navegação registra automaticamente chamadas, caminhos encontrados ou ausentes, custo e tamanho dos caminhos; sistemas adicionais podem registrar contadores pela API `LDA_AI.statistics.increment`.
 
 ### Autonomous Agents — Agentes Autônomos
 
@@ -135,7 +140,7 @@ Essa separação permite que os sistemas de inteligência computacional evoluam 
 
 ## Estado do Desenvolvimento
 
-**Projeto em fase de implementação.** Dijkstra e A* estão disponíveis no subsistema de navegação; os demais módulos e algoritmos continuam planejados.
+**Projeto em fase de implementação.** Dijkstra, A*, a API de métricas e o painel de estatísticas estão implementados. Os demais módulos e algoritmos continuam planejados.
 
 Consulte [usage.md](./usage.md) para o catálogo completo da API Lua, com instruções e exemplos de uso. Veja também [docs/navigation.md](./docs/navigation.md) para detalhes dos algoritmos de navegação.
 
